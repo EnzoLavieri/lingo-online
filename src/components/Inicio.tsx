@@ -28,6 +28,7 @@ function Jogo() {
     const escolhida = handleEscolha()
     console.log(escolhida)
 
+
     return (
         <div style={{ margin: "0 auto", textAlign: "center" }}>
             <h1>LINGO ONLINE</h1>
